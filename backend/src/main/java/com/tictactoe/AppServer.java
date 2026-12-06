@@ -22,7 +22,17 @@ public class AppServer {
 
     public static void main(String[] args) {
         // Configure SparkJava
-        Spark.port(4567);
+        int port = 4567;
+        String envPort = System.getenv("PORT");
+        if (envPort != null && !envPort.isEmpty()) {
+            try {
+                port = Integer.parseInt(envPort);
+            } catch (NumberFormatException e) {
+                // Use default port
+            }
+        }
+        Spark.port(port);
+        Spark.ipAddress("0.0.0.0");
 
         // Create database directory if it doesn't exist (relative to working dir)
         try {
