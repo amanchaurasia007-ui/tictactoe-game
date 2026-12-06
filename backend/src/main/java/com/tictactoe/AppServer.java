@@ -196,13 +196,13 @@ public class AppServer {
 
     private static String loadResourceAsString(String path) {
         try (var is = AppServer.class.getResourceAsStream(path)) {
-            if (is == null) {
-                return "<html><body><h1>Resource not found: " + path + "</h1></body></html>";
+            if (is != null) {
+                return new String(is.readAllBytes());
             }
-            return new String(is.readAllBytes());
+            // Fallback to disk if not in JAR
+            return Files.readString(Paths.get(frontendPath, path));
         } catch (IOException e) {
-            e.printStackTrace();
-            return "";
+            return "<html><body><h1>Resource not found: " + path + "</h1></body></html>";
         }
     }
 }
