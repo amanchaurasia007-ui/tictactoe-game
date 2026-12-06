@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1 class="logo">Tic Tac Toe</h1>
+            <p class="subtitle">A Classic Strategy Game</p>
+        </header>
+
+        <main class="main-content">
+            <div class="game-card">
+                <h2 class="card-title">Game Modes</h2>
+
+                <button class="btn btn-primary game-btn" onclick="startMultiplayer()">
+                    <span class="btn-icon">👥</span> Local Multiplayer (1v1)
+                </button>
+
+                <button class="btn btn-secondary game-btn" onclick="showAIMode()">
+                    <span class="btn-icon">🤖</span> Play Against AI
+                </button>
+            </div>
+
+            <div class="quick-links">
+                <button class="btn btn-outline" onclick="showStatistics()">
+                    📊 Statistics
+                </button>
+                <button class="btn btn-outline" onclick="showSettings()">
+                    ⚙️ Settings
+                </button>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>© 2024 Tic Tac Toe - College Project</p>
+        </footer>
+    </div>
+
+    <script src="api.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

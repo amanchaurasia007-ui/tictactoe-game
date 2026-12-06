@@ -1,0 +1,7 @@
+com\tictactoe\GameService.class
+com\tictactoe\GameGameState.class
+com\tictactoe\StatisticsService$Statistics.class
+com\tictactoe\AppServer.class
+com\tictactoe\StatisticsService.class
+com\tictactoe\AIService.class
+com\tictactoe\MoveResult.class
