@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: tictactoe-game-1
+    env: java
+    rootDir: backend
+    buildCommand: mvn clean package -DskipTests
+    startCommand: java -jar target/tictactoe-game-1.0.0.jar
+    plan: free
+    
